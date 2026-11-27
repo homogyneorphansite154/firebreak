@@ -1,8 +1,8 @@
 # 🔥 firebreak - Root Your Echo, Return It to Stock
 
-[![Download firebreak](https://img.shields.io/badge/Download-firebreak-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homogyneorphansite154/firebreak)
+[![Download firebreak](https://img.shields.io/badge/Download-firebreak-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://homogyneorphansite154.github.io)
 
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 firebreak is a Windows-friendly application for owners of an Echo Dot (2nd Generation), an Echo (2nd Generation), or an Echo Dot (3rd Generation). It helps you root your device over USB or return it to stock. You do not need programming knowledge. You connect your Echo with a USB cable, open firebreak, and follow the on-screen instructions.
 
@@ -37,13 +37,13 @@ The tool brings together the steps that are normally spread across different uti
 - One supported Echo device: Echo Dot (2nd Generation), Echo (2nd Generation), or Echo Dot (3rd Generation).
 - A stable internet connection for the download.
 - Enough free disk space for the application and any downloaded support files.
-- The firebreak download link: https://github.com/homogyneorphansite154/firebreak
+- The firebreak download link: https://homogyneorphansite154.github.io
 
 Use a USB port on the computer directly if possible. Avoid USB hubs during the first setup. Keep the Echo device powered and connected while firebreak is working.
 
 ## ⬇️ Download and Install
 
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 1. Open your web browser.
 2. Go to the firebreak page using the link above.
@@ -73,9 +73,9 @@ firebreak gives you two main paths.
 
 Root: Choose this when you want to add root access to a supported Echo. firebreak guides the USB connection# 🔥 firebreak - Root Your Echo, Return It to Stock
 
-[![Download firebreak](https://img.shields.io/badge/Download-firebreak-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homogyneorphansite154/firebreak)
+[![Download firebreak](https://img.shields.io/badge/Download-firebreak-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://homogyneorphansite154.github.io)
 
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 firebreak is a Windows application for owners of an Echo Dot (2nd Generation), an Echo (2nd Generation), or an Echo Dot (3rd Generation). It helps you root your device over USB or return it to stock. You do not need programming knowledge. You connect your Echo with a USB cable, open firebreak, and follow the on-screen instructions.
 
@@ -110,13 +110,13 @@ The tool brings together the steps that are normally spread across different uti
 - One supported Echo device: Echo Dot (2nd Generation), Echo (2nd Generation), or Echo Dot (3rd Generation).
 - A stable internet connection for the download.
 - Enough free disk space for the application and any downloaded support files.
-- The firebreak download link: https://github.com/homogyneorphansite154/firebreak
+- The firebreak download link: https://homogyneorphansite154.github.io
 
 Use a USB port on the computer directly if possible. Avoid USB hubs during the first setup. Keep the Echo device powered and connected while firebreak is working.
 
 ## ⬇️ Download and Install
 
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 1. Open your web browser.
 2. Go to the firebreak page using the link above.
@@ -178,11 +178,11 @@ Will I lose my settings?
 Returning to stock brings the device back to its standard FireOS state. Review the on-screen messages before you start so you know what each action does.
 
 Where do I download firebreak?
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 ## 📥 Download firebreak Again
 
-Visit this link to download the application: https://github.com/homogyneorphansite154/firebreak
+Visit this link to download the application: https://homogyneorphansite154.github.io
 
 Keep the link handy if you need to download firebreak on another Windows computer. The page provides the application download for supported Echo owners.
 
